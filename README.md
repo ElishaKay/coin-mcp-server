@@ -32,6 +32,10 @@ This project spins up a server that lets you query the current price of any cryp
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/pwh-pwh-coin-mcp-server).
+
 ## Getting Started 🏁
 
 Ready to dive into the crypto price pool? Here’s how to get this baby running:
